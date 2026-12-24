@@ -4,20 +4,28 @@ import SideMenu from "./SideMenu";
 
 function App() {
   return (
-    <div className="App">
+    <div
+      className="App"
+      style={{
+        backgroundColor: "#f7f7f7",
+        minHeight: "100vh",
+        paddingBottom: "40px",
+      }}
+    >
       <Header />
 
       {/* حاوية المحتوى */}
-      <div style={{ display: "flex", justifyContent: "center" }}>
-        {/* عمود المنشورات + القائمة الجانبية */}
+      <div style={{ display: "flex", justifyContent: "center", marginTop: "20px" }}>
         <div
           style={{
             display: "flex",
-            width: "60%",
+            width: "75%",
+            maxWidth: "1100px",
+            alignItems: "flex-start",
           }}
         >
           {/* المنشورات */}
-          <div style={{ width: "70%" }}>
+          <div style={{ width: "68%" }}>
             <Post />
             <Post />
             <Post />
@@ -26,7 +34,7 @@ function App() {
           </div>
 
           {/* القائمة الجانبية */}
-          <div style={{ width: "30%" }}>
+          <div style={{ width: "32%" }}>
             <SideMenu />
           </div>
         </div>
