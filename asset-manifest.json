@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/react-challenge-11/static/css/main.f592ec3c.css",
-    "main.js": "/react-challenge-11/static/js/main.f7c3899c.js",
+    "main.css": "/react-challenge-11/static/css/main.b82fbe67.css",
+    "main.js": "/react-challenge-11/static/js/main.6cbf1855.js",
     "static/js/453.5d2e260c.chunk.js": "/react-challenge-11/static/js/453.5d2e260c.chunk.js",
     "index.html": "/react-challenge-11/index.html",
-    "main.f592ec3c.css.map": "/react-challenge-11/static/css/main.f592ec3c.css.map",
-    "main.f7c3899c.js.map": "/react-challenge-11/static/js/main.f7c3899c.js.map",
+    "main.b82fbe67.css.map": "/react-challenge-11/static/css/main.b82fbe67.css.map",
+    "main.6cbf1855.js.map": "/react-challenge-11/static/js/main.6cbf1855.js.map",
     "453.5d2e260c.chunk.js.map": "/react-challenge-11/static/js/453.5d2e260c.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.f592ec3c.css",
-    "static/js/main.f7c3899c.js"
+    "static/css/main.b82fbe67.css",
+    "static/js/main.6cbf1855.js"
   ]
 }
